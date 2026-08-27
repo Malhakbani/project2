@@ -1,0 +1,214 @@
+/* Al Majlis — English */
+
+"app.name" = "Al Majlis";
+"unit.thousand" = "K";
+
+/* Tabs */
+"tab.home" = "Home";
+"tab.explore" = "Explore";
+"tab.search" = "Search";
+"tab.notifications" = "Notifications";
+"tab.profile" = "Profile";
+
+/* Auth */
+"auth.tagline" = "Discussion around the topics you care about — under a handle, not your name.";
+"auth.email.label" = "Email address";
+"auth.email.placeholder" = "name@example.com";
+"auth.sendCode" = "Send sign-in code";
+"auth.verify" = "Verify";
+"auth.resend" = "Resend";
+"auth.changeEmail" = "Change email";
+"auth.code.sentTo" = "We sent a 6-digit code to %@";
+"auth.privacyNote" = "No real name, no phone number. Your email is never shown to anyone else.";
+
+/* Feed */
+"feed.sort" = "Sort";
+"feed.sort.hot" = "Hot";
+"feed.sort.new" = "New";
+"feed.sort.top" = "Top";
+"home.empty.title" = "Follow a few topics";
+"home.empty.message" = "Posts from the topics and people you follow show up here.";
+"home.empty.action" = "Explore topics";
+
+/* Explore */
+"explore.followed" = "Topics you follow";
+"explore.trending" = "Trending now";
+"explore.topPosts" = "Top posts";
+"explore.suggested" = "Suggested for you";
+
+/* Topics */
+"topic.subtopics" = "Subtopics";
+"topic.memberCount" = "%@ followers";
+"topic.stats" = "%@ followers · %@ posts";
+"topic.empty.title" = "No posts yet";
+"topic.empty.message" = "Be the first to start a discussion here.";
+"action.follow" = "Follow";
+"action.following" = "Following";
+
+/* Posts & comments */
+"post.title" = "Post";
+"post.edited" = "edited";
+"post.locked" = "This post is locked";
+"post.noComments" = "No comments yet";
+"post.noComments.message" = "Start the discussion.";
+"comment.placeholder" = "Write a comment…";
+"comment.replyingTo" = "Replying to %@";
+"content.removed" = "Removed by moderation";
+
+/* Compose */
+"compose.newPost" = "New post";
+"compose.type" = "Post type";
+"compose.type.text" = "Text";
+"compose.type.link" = "Link";
+"compose.type.image" = "Image";
+"compose.title" = "Title";
+"compose.body" = "Write your post…";
+"compose.url" = "Link";
+"compose.imageUrl" = "Image URL";
+"compose.caption" = "Caption (optional)";
+"compose.guidelines" = "Content policy: illegal content, harassment, hate speech, spam, explicit sexual content and doxxing are removed on sight.";
+
+/* Actions */
+"action.retry" = "Retry";
+"action.report" = "Report";
+"action.reply" = "Reply";
+"action.send" = "Send";
+"action.share" = "Share";
+"action.delete" = "Delete";
+"action.cancel" = "Cancel";
+"action.close" = "Close";
+"action.confirm" = "Confirm";
+"action.publish" = "Publish";
+"action.save" = "Save";
+
+/* Report */
+"report.title" = "Report";
+"report.reason" = "Reason";
+"report.details" = "Anything else we should know? (optional)";
+"report.footer" = "Your report goes to this topic's moderators. Your handle is not shown to the author.";
+"report.sent" = "Report sent";
+"report.sent.message" = "The topic's moderators will review it.";
+"report.reason.illegal" = "Illegal content";
+"report.reason.harassment" = "Harassment or targeted abuse";
+"report.reason.hate_speech" = "Hate speech";
+"report.reason.spam" = "Spam or scam";
+"report.reason.sexual_content" = "Explicit sexual content";
+"report.reason.doxxing" = "Doxxing";
+"report.reason.misinformation" = "Misinformation";
+"report.reason.other" = "Something else";
+
+/* Moderation */
+"moderation.queue" = "Report queue";
+"moderation.queue.empty" = "Nothing waiting for review";
+"moderation.takeAction" = "Take action";
+"moderation.action" = "Action";
+"moderation.reason" = "Reason";
+"moderation.reason.footer" = "The reason is recorded in the moderation log and shown to the author, who can appeal.";
+"moderation.duration" = "Suspend for %@ days";
+"moderation.reporterNote" = "Reporter's note: %@";
+"moderation.youModerate" = "You moderate this topic";
+"moderation.action.warn" = "Warning";
+"moderation.action.remove_content" = "Remove content";
+"moderation.action.restore_content" = "Restore content";
+"moderation.action.pin_post" = "Pin";
+"moderation.action.unpin_post" = "Unpin";
+"moderation.action.lock_post" = "Lock discussion";
+"moderation.action.suspend_user" = "Temporary suspension";
+"moderation.action.ban_user" = "Permanent ban";
+
+/* Profile */
+"profile.joined" = "Joined %@";
+"profile.karma" = "Karma";
+"profile.followers" = "Followers";
+"profile.following" = "Following";
+"profile.posts" = "Posts";
+"profile.noPosts" = "No posts yet";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.language" = "Language";
+"settings.language.footer" = "The interface and its direction switch immediately, and notifications arrive in the same language.";
+"settings.notifications" = "Notifications";
+"settings.notifications.footer" = "Email is reserved for sign-in codes and security alerts.";
+"settings.push" = "Push notifications";
+"settings.push.replies" = "Replies to my posts";
+"settings.push.mentions" = "Mentions";
+"settings.push.trending" = "Activity in topics I follow";
+"settings.push.modActions" = "Moderator actions on my content";
+"settings.push.denied" = "Notifications are turned off in system settings";
+"settings.profile" = "Profile";
+"settings.bio" = "Bio";
+"settings.account" = "Account";
+"settings.username" = "Username";
+"settings.email" = "Email";
+"settings.email.footer" = "Your email is private and never shown to other members.";
+"settings.signOut" = "Sign out";
+
+/* Username */
+"username.change" = "Change username";
+"username.new" = "New username";
+"username.rules" = "3–20 characters: lowercase letters, numbers or underscores.";
+"username.status" = "Change status";
+"username.changesUsed" = "Changes used";
+"username.available" = "Available";
+"username.taken" = "Taken";
+"username.cooldown" = "You can change again after %@";
+"username.cooldownRule" = "%@ days must pass between changes.";
+"username.paidNotice" = "The first change is free. Each one after that is an in-app purchase.";
+"username.buy" = "Buy a username change";
+"username.creditReady" = "You have a change credit ready";
+"username.save" = "Save new username";
+"username.storeUnavailable" = "The store isn't available right now — try again later.";
+"username.purchaseUnverified" = "That purchase couldn't be verified.";
+
+/* Notifications */
+"notifications.empty" = "Nothing here yet";
+"notifications.markAllRead" = "Mark all read";
+"push.post_reply.title" = "New reply";
+"push.post_reply.body" = "%@ commented on your post";
+"push.comment_reply.title" = "New reply";
+"push.comment_reply.body" = "%@ replied to your comment";
+"push.mention.title" = "Mentioned you";
+"push.mention.body" = "%@ mentioned you in a discussion";
+"push.topic_trending.title" = "Activity in Al Majlis";
+"push.topic_trending.body" = "A topic you follow is busy right now";
+"push.mod_action.title" = "Moderation decision";
+"push.mod_action.body" = "A moderator acted on your content — you can appeal";
+"push.new_follower.title" = "New follower";
+"push.new_follower.body" = "%@ started following you";
+"push.appeal_decision.title" = "Appeal decided";
+"push.appeal_decision.body" = "There's a decision on your appeal";
+"push.generic.body" = "You have a new notification";
+
+/* Search */
+"search.placeholder" = "Search Al Majlis";
+"search.topics" = "Topics";
+"search.posts" = "Posts";
+"search.noResults" = "No results";
+
+/* Errors — keyed by the API's error codes */
+"error.network" = "Couldn't reach the server";
+"error.unauthorized" = "Your session expired — please sign in again";
+"auth.otp_invalid" = "That code isn't right";
+"auth.otp_expired" = "That code expired — request a new one";
+"auth.otp_cooldown" = "Please wait before requesting another code";
+"auth.otp_too_many_attempts" = "Too many attempts — request a new code";
+"auth.account_banned" = "This account is banned";
+"auth.account_suspended" = "Your account is suspended — you can still read and appeal";
+"rate.limited" = "Too many requests — try again shortly";
+"user.username_taken" = "That username is taken";
+"user.username_invalid" = "That username isn't allowed";
+"user.username_blocked" = "That username violates the naming policy";
+"user.username_cooldown" = "The cooldown period hasn't passed yet";
+"user.username_payment_required" = "This change requires a purchase";
+"post.locked" = "This post is locked";
+"post.invalid_payload" = "This post is missing something";
+"comment.too_deep" = "Maximum reply depth reached";
+"moderation.self_report" = "You can't report your own content";
+"moderation.duplicate_report" = "You already reported this";
+"moderation.forbidden" = "You don't moderate this topic";
+
+/* Accessibility */
+"a11y.upvote" = "Upvote";
+"a11y.downvote" = "Downvote";
+"a11y.score" = "Score %@";

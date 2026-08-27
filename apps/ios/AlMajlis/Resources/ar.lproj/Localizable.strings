@@ -1,0 +1,214 @@
+/* Al Majlis — Arabic (default language) */
+
+"app.name" = "المجلس";
+"unit.thousand" = " ألف";
+
+/* Tabs */
+"tab.home" = "الرئيسية";
+"tab.explore" = "استكشاف";
+"tab.search" = "بحث";
+"tab.notifications" = "التنبيهات";
+"tab.profile" = "حسابي";
+
+/* Auth */
+"auth.tagline" = "نقاش عربي حول المواضيع التي تهمك، باسم مستعار.";
+"auth.email.label" = "البريد الإلكتروني";
+"auth.email.placeholder" = "name@example.com";
+"auth.sendCode" = "أرسل رمز الدخول";
+"auth.verify" = "تحقّق";
+"auth.resend" = "إعادة الإرسال";
+"auth.changeEmail" = "تغيير البريد";
+"auth.code.sentTo" = "أرسلنا رمزًا مكوّنًا من ٦ أرقام إلى %@";
+"auth.privacyNote" = "لا نطلب اسمك الحقيقي ولا رقم جوالك. بريدك لا يظهر لأي مستخدم آخر.";
+
+/* Feed */
+"feed.sort" = "الترتيب";
+"feed.sort.hot" = "الأكثر تفاعلًا";
+"feed.sort.new" = "الأحدث";
+"feed.sort.top" = "الأعلى تقييمًا";
+"home.empty.title" = "ابدأ بمتابعة المواضيع";
+"home.empty.message" = "تابع المواضيع التي تهمك لتظهر منشوراتها هنا.";
+"home.empty.action" = "استكشف المواضيع";
+
+/* Explore */
+"explore.followed" = "مواضيع تتابعها";
+"explore.trending" = "الأكثر نشاطًا الآن";
+"explore.topPosts" = "أبرز المنشورات";
+"explore.suggested" = "مقترحة لك";
+
+/* Topics */
+"topic.subtopics" = "المواضيع الفرعية";
+"topic.memberCount" = "%@ متابع";
+"topic.stats" = "%@ متابع · %@ منشور";
+"topic.empty.title" = "لا توجد منشورات بعد";
+"topic.empty.message" = "كن أول من يبدأ النقاش هنا.";
+"action.follow" = "متابعة";
+"action.following" = "تتابعه";
+
+/* Posts & comments */
+"post.title" = "المنشور";
+"post.edited" = "مُعدّل";
+"post.locked" = "أُغلق النقاش في هذا المنشور";
+"post.noComments" = "لا توجد تعليقات بعد";
+"post.noComments.message" = "شارك برأيك وابدأ النقاش.";
+"comment.placeholder" = "اكتب تعليقًا…";
+"comment.replyingTo" = "رد على %@";
+"content.removed" = "أُزيل هذا المحتوى من قِبل الإشراف";
+
+/* Compose */
+"compose.newPost" = "منشور جديد";
+"compose.type" = "نوع المنشور";
+"compose.type.text" = "نص";
+"compose.type.link" = "رابط";
+"compose.type.image" = "صورة";
+"compose.title" = "العنوان";
+"compose.body" = "اكتب منشورك…";
+"compose.url" = "الرابط";
+"compose.imageUrl" = "رابط الصورة";
+"compose.caption" = "تعليق (اختياري)";
+"compose.guidelines" = "التزم بسياسة المحتوى: يُزال فورًا المحتوى المخالف للأنظمة، والتحرش، وخطاب الكراهية، والسبام، والمحتوى الجنسي، ونشر البيانات الشخصية.";
+
+/* Actions */
+"action.retry" = "إعادة المحاولة";
+"action.report" = "إبلاغ";
+"action.reply" = "رد";
+"action.send" = "إرسال";
+"action.share" = "مشاركة";
+"action.delete" = "حذف";
+"action.cancel" = "إلغاء";
+"action.close" = "إغلاق";
+"action.confirm" = "تأكيد";
+"action.publish" = "نشر";
+"action.save" = "حفظ";
+
+/* Report */
+"report.title" = "إبلاغ";
+"report.reason" = "سبب البلاغ";
+"report.details" = "تفاصيل إضافية (اختياري)";
+"report.footer" = "يصل بلاغك إلى مشرفي الموضوع، ولا يُكشف اسمك لصاحب المحتوى.";
+"report.sent" = "تم إرسال البلاغ";
+"report.sent.message" = "سيراجعه فريق الإشراف في هذا الموضوع.";
+"report.reason.illegal" = "محتوى مخالف للأنظمة";
+"report.reason.harassment" = "تحرش أو إساءة موجّهة";
+"report.reason.hate_speech" = "خطاب كراهية";
+"report.reason.spam" = "سبام أو احتيال";
+"report.reason.sexual_content" = "محتوى جنسي صريح";
+"report.reason.doxxing" = "نشر بيانات شخصية";
+"report.reason.misinformation" = "معلومات مضللة";
+"report.reason.other" = "سبب آخر";
+
+/* Moderation */
+"moderation.queue" = "طابور البلاغات";
+"moderation.queue.empty" = "لا توجد بلاغات معلّقة";
+"moderation.takeAction" = "اتخاذ إجراء";
+"moderation.action" = "الإجراء";
+"moderation.reason" = "السبب";
+"moderation.reason.footer" = "يُسجَّل السبب في سجل الإشراف ويظهر لصاحب المحتوى مع حقه في الاعتراض.";
+"moderation.duration" = "مدة الإيقاف: %@ يوم";
+"moderation.reporterNote" = "ملاحظة المبلّغ: %@";
+"moderation.youModerate" = "أنت مشرف على هذا الموضوع";
+"moderation.action.warn" = "تحذير";
+"moderation.action.remove_content" = "إزالة المحتوى";
+"moderation.action.restore_content" = "استعادة المحتوى";
+"moderation.action.pin_post" = "تثبيت";
+"moderation.action.unpin_post" = "إلغاء التثبيت";
+"moderation.action.lock_post" = "إغلاق النقاش";
+"moderation.action.suspend_user" = "إيقاف مؤقت";
+"moderation.action.ban_user" = "حظر دائم";
+
+/* Profile */
+"profile.joined" = "انضم في %@";
+"profile.karma" = "النقاط";
+"profile.followers" = "المتابعون";
+"profile.following" = "يتابع";
+"profile.posts" = "المنشورات";
+"profile.noPosts" = "لا توجد منشورات بعد";
+
+/* Settings */
+"settings.title" = "الإعدادات";
+"settings.language" = "اللغة";
+"settings.language.footer" = "تتغير لغة الواجهة واتجاهها فورًا، وتصلك التنبيهات باللغة نفسها.";
+"settings.notifications" = "التنبيهات";
+"settings.notifications.footer" = "البريد الإلكتروني مخصص لرموز الدخول وتنبيهات الأمان فقط.";
+"settings.push" = "تنبيهات الجهاز";
+"settings.push.replies" = "الردود على منشوراتي";
+"settings.push.mentions" = "الإشارات إليّ";
+"settings.push.trending" = "النشاط في المواضيع التي أتابعها";
+"settings.push.modActions" = "قرارات الإشراف على محتواي";
+"settings.push.denied" = "التنبيهات معطّلة من إعدادات النظام";
+"settings.profile" = "الملف الشخصي";
+"settings.bio" = "نبذة";
+"settings.account" = "الحساب";
+"settings.username" = "اسم المستخدم";
+"settings.email" = "البريد الإلكتروني";
+"settings.email.footer" = "بريدك خاص بك ولا يظهر لأي مستخدم آخر.";
+"settings.signOut" = "تسجيل الخروج";
+
+/* Username */
+"username.change" = "تغيير اسم المستخدم";
+"username.new" = "الاسم الجديد";
+"username.rules" = "٣ إلى ٢٠ حرفًا لاتينيًا صغيرًا أو أرقامًا أو شرطة سفلية.";
+"username.status" = "حالة التغيير";
+"username.changesUsed" = "مرات التغيير";
+"username.available" = "الاسم متاح";
+"username.taken" = "الاسم محجوز";
+"username.cooldown" = "يمكنك التغيير بعد %@";
+"username.cooldownRule" = "يلزم مرور %@ يومًا بين كل تغيير وآخر.";
+"username.paidNotice" = "التغيير الأول مجاني. التغييرات التالية تتطلب عملية شراء داخل التطبيق.";
+"username.buy" = "شراء تغيير الاسم";
+"username.creditReady" = "لديك رصيد تغيير جاهز";
+"username.save" = "حفظ الاسم الجديد";
+"username.storeUnavailable" = "المتجر غير متاح حاليًا، حاول لاحقًا.";
+"username.purchaseUnverified" = "تعذّر التحقق من عملية الشراء.";
+
+/* Notifications */
+"notifications.empty" = "لا توجد تنبيهات بعد";
+"notifications.markAllRead" = "تعليم الكل كمقروء";
+"push.post_reply.title" = "رد جديد";
+"push.post_reply.body" = "علّق %@ على منشورك";
+"push.comment_reply.title" = "رد جديد";
+"push.comment_reply.body" = "رد %@ على تعليقك";
+"push.mention.title" = "أشار إليك";
+"push.mention.body" = "أشار إليك %@ في نقاش";
+"push.topic_trending.title" = "نشاط في المجلس";
+"push.topic_trending.body" = "نقاش نشط في موضوع تتابعه";
+"push.mod_action.title" = "قرار إشراف";
+"push.mod_action.body" = "اتُّخذ إجراء إشرافي على محتواك، ويمكنك الاعتراض";
+"push.new_follower.title" = "متابع جديد";
+"push.new_follower.body" = "بدأ %@ بمتابعتك";
+"push.appeal_decision.title" = "نتيجة الاعتراض";
+"push.appeal_decision.body" = "صدر قرار في اعتراضك";
+"push.generic.body" = "لديك تنبيه جديد";
+
+/* Search */
+"search.placeholder" = "ابحث في المجلس";
+"search.topics" = "المواضيع";
+"search.posts" = "المنشورات";
+"search.noResults" = "لا توجد نتائج";
+
+/* Errors — keyed by the API's error codes */
+"error.network" = "تعذّر الاتصال بالخادم";
+"error.unauthorized" = "انتهت الجلسة، سجّل الدخول من جديد";
+"auth.otp_invalid" = "رمز التحقق غير صحيح";
+"auth.otp_expired" = "انتهت صلاحية الرمز، اطلب رمزًا جديدًا";
+"auth.otp_cooldown" = "انتظر قليلًا قبل طلب رمز جديد";
+"auth.otp_too_many_attempts" = "محاولات كثيرة، اطلب رمزًا جديدًا";
+"auth.account_banned" = "تم حظر هذا الحساب";
+"auth.account_suspended" = "حسابك موقوف مؤقتًا، ويمكنك القراءة والاعتراض";
+"rate.limited" = "عدد كبير من الطلبات، حاول لاحقًا";
+"user.username_taken" = "اسم المستخدم محجوز";
+"user.username_invalid" = "اسم المستخدم غير صالح";
+"user.username_blocked" = "اسم المستخدم مخالف للسياسة";
+"user.username_cooldown" = "لم تنتهِ مدة الانتظار بعد";
+"user.username_payment_required" = "هذا التغيير يتطلب عملية شراء";
+"post.locked" = "أُغلق النقاش في هذا المنشور";
+"post.invalid_payload" = "أكمل بيانات المنشور";
+"comment.too_deep" = "تجاوزت الحد الأقصى لتداخل الردود";
+"moderation.self_report" = "لا يمكنك الإبلاغ عن محتواك";
+"moderation.duplicate_report" = "سبق أن أبلغت عن هذا المحتوى";
+"moderation.forbidden" = "لا تملك صلاحية الإشراف هنا";
+
+/* Accessibility */
+"a11y.upvote" = "تصويت مؤيد";
+"a11y.downvote" = "تصويت معارض";
+"a11y.score" = "النتيجة %@";
