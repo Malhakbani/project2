@@ -1,0 +1,9 @@
+process.env.NODE_ENV = 'test';
+process.env.DB_TYPE = 'sqlite';
+process.env.DB_NAME = ':memory:';
+process.env.JWT_SECRET = 'test-secret';
+process.env.EMAIL_PROVIDER = 'console';
+process.env.PUSH_PROVIDER = 'console';
+process.env.REDIS_ENABLED = 'false';
+process.env.MEILI_ENABLED = 'false';
+process.env.OTP_RESEND_COOLDOWN_SECONDS = '0';

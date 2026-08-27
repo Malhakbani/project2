@@ -1,0 +1,54 @@
+# Local development stack. Production runs in-Kingdom (GCP Dammam / OCI Jeddah)
+# to satisfy PDPL data residency — see docs/COMPLIANCE.md.
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: almajlis
+      POSTGRES_PASSWORD: almajlis
+      POSTGRES_DB: almajlis
+    ports: ['5432:5432']
+    volumes: ['pgdata:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U almajlis']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ['6379:6379']
+    command: ['redis-server', '--appendonly', 'yes']
+    volumes: ['redisdata:/data']
+
+  # Arabic tokenisation out of the box — the reason we don't use Postgres FTS.
+  meilisearch:
+    image: getmeili/meilisearch:v1.10
+    environment:
+      MEILI_MASTER_KEY: dev-master-key
+      MEILI_ENV: development
+    ports: ['7700:7700']
+    volumes: ['meilidata:/meili_data']
+
+  api:
+    build: ./apps/api
+    depends_on:
+      postgres: { condition: service_healthy }
+    environment:
+      DB_HOST: postgres
+      DB_USER: almajlis
+      DB_PASSWORD: almajlis
+      DB_NAME: almajlis
+      REDIS_ENABLED: 'true'
+      REDIS_URL: redis://redis:6379
+      MEILI_ENABLED: 'true'
+      MEILI_HOST: http://meilisearch:7700
+      MEILI_API_KEY: dev-master-key
+      JWT_SECRET: dev-secret-change-me
+      CORS_ORIGINS: http://localhost:3001
+    ports: ['3000:3000']
+
+volumes:
+  pgdata:
+  redisdata:
+  meilidata:
